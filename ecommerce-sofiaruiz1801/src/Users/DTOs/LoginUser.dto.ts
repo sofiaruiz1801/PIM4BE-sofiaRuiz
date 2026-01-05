@@ -1,0 +1,18 @@
+import { PickType } from '@nestjs/swagger';
+import { CreateUserDto } from './CreateUser.dto';
+
+export class LoginUserDto extends PickType(CreateUserDto, [
+  'email',
+  'password',
+]) {}
+
+// {
+//   @IsString()
+//   @IsEmail()
+//   @IsNotEmpty()
+//   email: string;
+
+//   @IsString()
+//   @IsNotEmpty()
+//   password: string;
+// }
